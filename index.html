@@ -796,9 +796,10 @@
             <p class="section-sub">Own the code forever. No per-seat pricing, no monthly subscriptions.</p>
           </div>
           <div class="filter-bar" role="group" aria-label="Filter products">
-            <button class="filter-btn active" data-filter="all">All (3)</button>
+            <button class="filter-btn active" data-filter="all">All (4)</button>
             <button class="filter-btn" data-filter="chatbot">AI Chatbots</button>
             <button class="filter-btn" data-filter="scraper">Lead Gen</button>
+            <button class="filter-btn" data-filter="analytics">Analytics</button>
           </div>
         </div>
 
@@ -883,6 +884,34 @@
               <div class="card-actions">
                 <button class="btn-sm" data-modal="gmaps">Specs</button>
                 <a class="btn-sm btn-sm-primary" href="https://payhip.com/b/3qezC" target="_blank" rel="noopener">Get ZIP →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="analytics">
+            <div>
+              <div class="card-top">
+                <div class="card-icon blue">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13h3l3-7 4 14 3-7h5"/></svg>
+                </div>
+                <span class="badge-tag">Analytics + AI</span>
+              </div>
+              <h3>Pulse Analytics — Self-Hosted AI Web Analytics</h3>
+              <p class="card-desc">Cookie-free multi-site analytics (~40 MB RAM) with an integrated AI Specialist and Telegram, Email &amp; WhatsApp digests.</p>
+              <ul class="feature-list">
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Gemini + Groq AI Specialist + memory</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Telegram, Email &amp; WhatsApp reports</li>
+                <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>5 languages, UTM &amp; Short Links (/go)</li>
+              </ul>
+            </div>
+            <div class="card-footer">
+              <div class="price-block">
+                <span class="price">$39</span>
+                <span class="price-note">One-time payment</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn-sm" data-modal="pulse">Specs</button>
+                <a class="btn-sm btn-sm-primary" href="https://payhip.com/b/CyAJz" target="_blank" rel="noopener">Get ZIP →</a>
               </div>
             </div>
           </article>
@@ -1099,6 +1128,7 @@
         <a href="https://payhip.com/b/v91nB" target="_blank" rel="noopener">WhatsApp Bot</a>
         <a href="https://payhip.com/b/QguVv" target="_blank" rel="noopener">Telegram Bot</a>
         <a href="https://payhip.com/b/3qezC" target="_blank" rel="noopener">GMaps Scraper</a>
+        <a href="https://payhip.com/b/CyAJz" target="_blank" rel="noopener">Pulse Analytics</a>
       </div>
     </div>
   </footer>
@@ -1251,6 +1281,24 @@
           "Python 3.11+, Playwright / BeautifulSoup, Pandas",
           "Dockerized for headless Linux or local runs",
           "No paid scraping API subscription needed"
+        ]
+      },
+      pulse: {
+        tag: "First-Party Analytics + AI",
+        title: "Pulse Analytics — Self-Hosted AI Web Analytics",
+        desc: "Lightweight (~40 MB RAM), cookie-free multi-site analytics with an integrated AI Specialist (Gemini/Groq), UTM & Short Links, and automated Telegram/Email/WhatsApp digests.",
+        price: "$39",
+        url: "https://payhip.com/b/CyAJz",
+        includes: [
+          "FastAPI + SQLite backend + 5-language dashboard (ES/EN/PT/FR/DE)",
+          "Cookie-free tracker.js with scroll depth, time-on-page & outbound clicks",
+          "AI Specialist cascade (Gemini/Groq/OpenAI) with rolling SQLite memory",
+          "Dockerfile, docker-compose.yml, .env.example & 10 passing pytest tests"
+        ],
+        stack: [
+          "Python 3.11+, FastAPI, SQLite (WAL mode), Chart.js",
+          "Gemini + Groq + OpenAI cascade with local deterministic fallback",
+          "Runs in 128 MB RAM-capped Docker container (~40 MB idle)"
         ]
       }
     };
